@@ -1,4 +1,4 @@
-# 🐾 Terrestrial Fauna — Dynamic Wildlife & Urban Animals
+# 🐾 Lively Ambient Animals — Dynamic Wildlife & Urban Animals
 
 [![Platform](https://img.shields.io/badge/Platform-GTA_San_Andreas_PC_(v1.0_US)-blue?style=for-the-badge)](#3-requirements--installation)
 [![Version](https://img.shields.io/badge/Version-1.0.0-2ea44f?style=for-the-badge)](#6-changelog)
@@ -28,7 +28,7 @@
 ## 1. Introduction & Key Features
 
 ### Why This Mod Exists
-Grand Theft Auto: San Andreas spans bustling urban cities, dense pine forests, rural farmlands, and arid desert badlands—yet its streets, woods, and canyons are mostly devoid of living wildlife. **Terrestrial Fauna** brings every biome to life with **16 distinct species** generated entirely in memory at runtime, requiring zero external `.dff` or `.txd` model replacements.
+Grand Theft Auto: San Andreas spans bustling urban cities, dense pine forests, rural farmlands, and arid desert badlands—yet its streets, woods, and canyons are mostly devoid of living wildlife. **Lively Ambient Animals** brings every biome to life with **16 distinct species** generated entirely in memory at runtime, requiring zero external `.dff` or `.txd` model replacements.
 
 ### 16 Procedurally Generated Animal Species
 Every animal is built from a procedural skeletal mesh paired with a procedural texture atlas and individualized locomotion, mass, and native biome habitats:
@@ -69,7 +69,7 @@ Every animal is built from a procedural skeletal mesh paired with a procedural t
 
 ## 2. Open Source & Architecture Overview
 
-**Terrestrial Fauna** is organized into modular subsystems covering procedural assets, animation, lighting/rendering, configuration, and world simulation:
+**Lively Ambient Animals** is organized into modular subsystems covering procedural assets, animation, lighting/rendering, configuration, and world simulation:
 
 ```text
 source/
@@ -100,13 +100,13 @@ source/
 - **ASI Loader** (such as [Silent's ASI Loader](https://www.gtagarage.com/mods/show.php?id=21709) or the loader bundled with ModLoader)
 
 ### Installation Steps
-1. Download the latest release archive (`TerrestrialFauna.zip`).
-2. Extract **`TerrestrialFauna.asi`** (and optionally its `.ini` config file) directly into your **GTA San Andreas root directory** (where `gta_sa.exe` is located), or into a subfolder inside `modloader/`.
+1. Download the latest release archive (`Lively Ambient Animals.zip`).
+2. Extract **`Lively Ambient Animals.asi`** (and optionally its `.ini` config file) directly into your **GTA San Andreas root directory** (where `gta_sa.exe` is located), or into a subfolder inside `modloader/`.
 3. Launch the game. Default configuration settings will be generated automatically if no `.ini` file is present.
 
 ---
 
-## 4. Configuration Guide (`TerrestrialFauna.ini`)
+## 4. Configuration Guide (`Lively Ambient Animals.ini`)
 
 You can customize spawning, distance thresholds, shadows, and interaction behavior in the plugin's `.ini` file using any text editor:
 - **Spawn & Despawn Distances:** Control the annular spawn ring (`50m`–`135m` minimum defaults) and outer despawn distance (`150m`+ with smooth horizon fade).
